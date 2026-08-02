@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# Material dos casos — NUNCA deve ir para o repositório.
+# Gravações de audiência e transcrições contêm dados pessoais e sigilosos.
+# ---------------------------------------------------------------------------
+entrada/
+saida/
+processados/
+video_pacote/
+
+# Mídia e transcrições soltas na raiz
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.m4v
+*.webm
+*.mpg
+*.mpeg
+*.wmv
+*.flv
+*.ts
+*.3gp
+*.ogv
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.flac
+*.wma
+*.srt
+*.zip
+
+# Saídas e registros de execução
+*.log
+*.bak
+*.transcript_cache.json
+*.cache.json
+video_agosto.*
+videowilton.*
+
+# Ambiente Python (3+ GB — recriado sozinho pelo transcrever.sh)
+venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# Configuração local: pode conter o token do Hugging Face
+config.local.ini
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

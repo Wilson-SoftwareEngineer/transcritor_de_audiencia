@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Transcritor de Audiências
+Comment=Transcreve os vídeos que estiverem na pasta "entrada"
+Exec=env ABERTO_POR_ATALHO=1 "/home/kali-agent/videoTranscriber/transcrever.sh"
+Path=/home/kali-agent/videoTranscriber
+Icon=text-x-generic
+Terminal=true
+Categories=AudioVideo;Utility;

@@ -1,0 +1,12 @@
+# Transcrição + diarização para audiências judiciais
+# Python 3.10+ recomendado
+
+# Transcrição de fala (Whisper via CTranslate2 — mais rápido e leve que o original)
+faster-whisper>=1.0.3
+
+# Diarização de locutores (requer token HuggingFace com acesso a pyannote/speaker-diarization-3.1)
+pyannote.audio>=3.3.0
+
+# Backend de deep learning (CPU e GPU)
+torch>=2.1.0
+torchaudio>=2.1.0
